@@ -1,0 +1,4 @@
+/.venv/
+/.ollama-runtime/
+__pycache__/
+/models/
